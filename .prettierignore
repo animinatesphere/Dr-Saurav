@@ -1,0 +1,2 @@
+# Ignore service-detail.html due to Livewire components
+base/templates/base/service-detail.html
